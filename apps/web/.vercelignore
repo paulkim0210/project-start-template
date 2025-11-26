@@ -1,0 +1,4 @@
+../packages
+../supabase
+../apps/worker
+../node_modules

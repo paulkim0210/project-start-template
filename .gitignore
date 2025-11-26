@@ -1,0 +1,97 @@
+# ===========================
+# OS / Editor
+# ===========================
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*.tmp
+*.log
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+
+# ===========================
+# Node / pnpm
+# ===========================
+node_modules/
+.pnpm-store/
+.pnp.*
+*.tsbuildinfo
+npm-debug.log*
+pnpm-debug.log*
+
+
+# ===========================
+# Build outputs (workspace 전체)
+# ===========================
+dist/
+build/
+out/
+.next/
+.turbo/
+.cache/
+.vercel/
+.netlify/
+
+
+# ===========================
+# Environment & secrets
+# ===========================
+.env
+.env.*
+!.env.example
+
+
+# ===========================
+# Turborepo (future use)
+# ===========================
+turbo.json.lock
+
+
+# ===========================
+# Supabase
+# ===========================
+supabase/.branches/
+supabase/.temp/
+supabase/.supabase/
+supabase/functions/node_modules/
+
+
+# ===========================
+# Next.js
+# ===========================
+apps/web/.next/
+apps/web/out/
+apps/web/node_modules/
+apps/web/.eslintcache
+
+
+# ===========================
+# Cloudflare Worker (future)
+# ===========================
+apps/worker/dist/
+apps/worker/.wrangler/
+apps/worker/.dev.vars
+
+
+# ===========================
+# TypeScript
+# ===========================
+*.d.ts.map
+*.js.map
+*.mjs.map
+
+
+# ===========================
+# Misc build artifacts
+# ===========================
+*.tar
+*.tgz
+*.zip
+*.pem
+
